@@ -5,9 +5,8 @@ This repository contains the reproducible analysis for **APM1205 Formative Asses
 ## Files
 
 - `FA8_Regression_Diagnostics.Rmd` — complete R Markdown analysis, code, plots, tables, and interpretation prompts.
-- `data/` — place the UCI Excel dataset here if you prefer not to download it during knitting. The expected filename is `Concrete_Data.xls`.
 - `README.md` — project and reproduction instructions.
-- `.gitignore` — excludes temporary R and rendered files.
+- `FA8_Regression_Diagnostic.pdf`— complete pdf report.
 
 ## Model carried over from FA7
 
@@ -27,7 +26,7 @@ The R Markdown file automatically downloads the original Excel dataset if `data/
 
 ## Requirements
 
-R and RStudio are recommended. Install the required packages once:
+Install the required packages once:
 
 ```r
 install.packages(c(
@@ -42,19 +41,6 @@ install.packages(c(
 
 Open `FA8_Regression_Diagnostics.Rmd` in RStudio, then select **Knit** to render HTML or PDF.
 
-You can also render HTML from the R console:
-
-```r
-rmarkdown::render("FA8_Regression_Diagnostics.Rmd", output_format = "html_document")
-```
-
-To render PDF, a LaTeX distribution must be installed:
-
-```r
-rmarkdown::render("FA8_Regression_Diagnostics.Rmd", output_format = "pdf_document")
-```
-
-The report downloads the dataset if it is not already in `data/`. Internet access is therefore needed on the first run unless the Excel file is supplied locally.
 
 ## Important interpretation reminder
 
